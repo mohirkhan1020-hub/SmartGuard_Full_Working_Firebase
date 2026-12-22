@@ -1,0 +1,2 @@
+-keep class mohir.khan.admin.models.** { *; }
+-dontwarn com.google.firebase.**
