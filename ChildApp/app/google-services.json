@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "363599105052",
+    "project_id": "linkapp-af85e",
+    "storage_bucket": "linkapp-af85e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363599105052:android:b8139201abd02343e0e3d9",
+        "android_client_info": {
+          "package_name": "mohir.khan.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtVdMYvACl0FVhi5yN2MreVhwYFgbbZoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
